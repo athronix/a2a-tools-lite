@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.0.0 — 2026-12-01
+
+**改名**：`a2a-mcp-bridge` → `a2a-tools-lite`。
+
+原因：与 `a2a-mcp-adapter`（协议级适配器，15 工具、审批卡、流式）名字过于接近，定位也不同——
+本项目是「最小可用的零依赖工具集」，adapter 是「MCP 承载 A2A 全流程」。
+
+- npm 包名 / `bin` / MCP `serverInfo.name` 全部改为 `a2a-tools-lite`
+- 仓库更名：`athronix/a2a-tools-lite`
+- 功能不变：5 个工具（`a2a_agents` / `a2a_send` / `a2a_task` / `a2a_answer` / `a2a_cancel`）
+
 ## 1.0.0 — 2026-11-28
 
 首个版本。把 A2A agent 暴露为 MCP 工具，供原生 A2A 通道被账号类型门控的宿主使用。

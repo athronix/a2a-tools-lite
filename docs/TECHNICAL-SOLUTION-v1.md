@@ -1,4 +1,4 @@
-# 技术方案：a2a-mcp-bridge v1.0.0
+# 技术方案：a2a-tools-lite v1.0.0
 
 ## 1. 分层（DDD 四层，单向依赖）
 

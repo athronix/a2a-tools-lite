@@ -1,4 +1,4 @@
-# a2a-mcp-bridge
+# a2a-tools-lite
 
 把任意 **A2A agent** 暴露成 **MCP 工具**，用于宿主（如 WorkBuddy）的原生 A2A 通道被账号类型门控挡住时，
 仍能在对话里让远程 agent 干活。
@@ -11,7 +11,7 @@
 
 WorkBuddy 桌面端的原生 A2A 出站要求 `accessToken && enterpriseId`（企业/企微托管账号）。
 个人账号永远拿不到 `enterpriseId`，桌面端会直接把 `CODEBUDDY_A2A_OUTBOUND_ENABLED` 置 0、
-清空发现 URL。`a2a-mcp-bridge` 用 MCP 达到同等效果：一份用户级配置 + 一次"信任"点击。
+清空发现 URL。`a2a-tools-lite` 用 MCP 达到同等效果：一份用户级配置 + 一次"信任"点击。
 
 | | 原生 A2A | 本桥 |
 |---|---|---|
@@ -22,8 +22,8 @@ WorkBuddy 桌面端的原生 A2A 出站要求 `accessToken && enterpriseId`（�
 ## 安装
 
 ```bash
-git clone https://github.com/athronix/a2a-mcp-bridge.git
-cd a2a-mcp-bridge
+git clone https://github.com/athronix/a2a-tools-lite.git
+cd a2a-tools-lite
 npm install && npm run build
 ```
 
@@ -34,10 +34,10 @@ npm install && npm run build
 ```jsonc
 {
   "mcpServers": {
-    "a2a-bridge": {
+    "a2a-tools-lite": {
       "type": "stdio",
       "command": "node",
-      "args": ["<绝对路径>/a2a-mcp-bridge/dist/index.js"],
+      "args": ["<绝对路径>/a2a-tools-lite/dist/index.js"],
       "env": {
         "A2A_SERVICE_URL": "http://127.0.0.1:8787/",
         "A2A_DEADLINE_MS": "600000"

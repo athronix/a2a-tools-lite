@@ -3,7 +3,7 @@
 ## CL-001 · v1.0.0 首个版本（2026-11-28）
 
 **类型**：新项目（场景 A）
-**范围**：把 `workbuddy-a2a-service/mcp/a2a-bridge.mjs` 原型抽为独立 TS 项目
+**范围**：把 `workbuddy-a2a-service/mcp/a2a-tools-lite.mjs` 原型抽为独立 TS 项目
 
 ### 变更内容
 

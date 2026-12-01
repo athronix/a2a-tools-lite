@@ -1,4 +1,4 @@
-# 需求：a2a-mcp-bridge v1.0.0
+# 需求：a2a-tools-lite v1.0.0
 
 ## 1. 背景
 
@@ -14,7 +14,7 @@ A2A 服务的能力暴露为工具，让任意账号都能"在对话里让远程
 
 | 项 | 内容 |
 |---|---|
-| 交付物 | 一个零依赖 Node stdio MCP server，npm 包 `a2a-mcp-bridge` |
+| 交付物 | 一个零依赖 Node stdio MCP server，npm 包 `a2a-tools-lite` |
 | 协议 | A2A 服务端 JSON-RPC（`workbuddy-a2a` 的 `SendMessage` / `GetTask` / `CancelTask`） |
 | 传输 | MCP stdio，换行分隔 JSON-RPC 2.0 |
 | 配置 | 环境变量 + `~/.workbuddy-a2a/config.json`（token 不落 MCP 配置） |
@@ -47,7 +47,7 @@ A2A 服务的能力暴露为工具，让任意账号都能"在对话里让远程
 ## 5. 约束
 
 - Node ≥ 20（使用 `AbortSignal`/`fetch` 之外的现代 API，但传输层固定用 `node:http`）
-- 单文件 CLI 入口 `dist/index.js`，`bin` 暴露 `a2a-mcp-bridge`
+- 单文件 CLI 入口 `dist/index.js`，`bin` 暴露 `a2a-tools-lite`
 - 不引入 MCP SDK：手写 `initialize` / `tools/list` / `tools/call` 三个方法
 
 ## 6. 术语

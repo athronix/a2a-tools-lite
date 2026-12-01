@@ -51,7 +51,7 @@ test('bridge lists agents and runs a trivial task against the real service', { s
   const bridge = startBridge({});
   try {
     const init = await bridge.call('initialize', { protocolVersion: '2025-06-18', capabilities: {} });
-    assert.equal(init.result.serverInfo.name, 'a2a-bridge');
+    assert.equal(init.result.serverInfo.name, 'a2a-tools-lite');
 
     const agents = await bridge.call('tools/call', { name: 'a2a_agents', arguments: {} });
     const view = JSON.parse(agents.result.content[0].text);

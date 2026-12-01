@@ -8,8 +8,8 @@
 ## 构建
 
 ```bash
-git clone https://github.com/athronix/a2a-mcp-bridge.git
-cd a2a-mcp-bridge
+git clone https://github.com/athronix/a2a-tools-lite.git
+cd a2a-tools-lite
 npm ci || npm install
 npm run build        # 产出 dist/
 npm test             # 25 个单测
@@ -20,16 +20,16 @@ npm test             # 25 个单测
 编辑 `~/.workbuddy/mcp.json`（保留已有 server），加入：
 
 ```jsonc
-"a2a-bridge": {
+"a2a-tools-lite": {
   "type": "stdio",
   "command": "node",
-  "args": ["<绝对路径>/a2a-mcp-bridge/dist/index.js"],
+  "args": ["<绝对路径>/a2a-tools-lite/dist/index.js"],
   "env": { "A2A_SERVICE_URL": "http://127.0.0.1:8787/" },
   "timeout": 600000
 }
 ```
 
-然后让宿主加载：WorkBuddy → 连接器管理页 → 右上角自定义连接器 → 对 `a2a-bridge` 点"信任"；
+然后让宿主加载：WorkBuddy → 连接器管理页 → 右上角自定义连接器 → 对 `a2a-tools-lite` 点"信任"；
 列表里没有则重启 WorkBuddy。
 
 ## 自检（不依赖宿主）
@@ -41,7 +41,7 @@ printf '%s\n' \
 | node dist/index.js
 ```
 
-期望：第一行 `serverInfo.name = a2a-bridge`；第二行列出 5 个工具。
+期望：第一行 `serverInfo.name = a2a-tools-lite`；第二行列出 5 个工具。
 
 ## 排障
 

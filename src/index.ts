@@ -18,7 +18,7 @@ const server = createMcpServer(bridge);
 
 if (process.env.A2A_BRIDGE_DEBUG === '1') {
   process.stderr.write(
-    `[a2a-bridge] endpoint=${config.serviceUrl} token=${config.token ? 'set' : 'none'} deadline=${config.deadlineMs}ms\n`,
+    `[a2a-tools-lite] endpoint=${config.serviceUrl} token=${config.token ? 'set' : 'none'} deadline=${config.deadlineMs}ms\n`,
   );
 }
 

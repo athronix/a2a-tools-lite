@@ -8,7 +8,7 @@
 import { BridgeFailure, type A2ABridge } from '../application/bridge.js';
 import { TOOLS, type ToolName } from './tools.js';
 
-export const SERVER_INFO = { name: 'a2a-bridge', version: '1.0.0' } as const;
+export const SERVER_INFO = { name: 'a2a-tools-lite', version: '2.0.0' } as const;
 export const PROTOCOL_VERSION = '2025-06-18';
 
 export interface JsonRpcResponse {

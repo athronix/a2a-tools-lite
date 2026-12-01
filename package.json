@@ -1,12 +1,20 @@
 {
-  "name": "a2a-mcp-bridge",
-  "version": "1.0.0",
-  "description": "Expose an A2A agent as MCP tools — for hosts whose native A2A channel is gated by account type",
+  "name": "a2a-tools-lite",
+  "version": "2.0.0",
+  "description": "Lightweight zero-dependency MCP tools for an A2A agent (5 tools, single file, easy to audit)",
   "type": "module",
-  "bin": { "a2a-mcp-bridge": "dist/index.js" },
+  "bin": {
+    "a2a-tools-lite": "dist/index.js"
+  },
   "main": "dist/index.js",
-  "files": ["dist", "README.md", "LICENSE"],
-  "engines": { "node": ">=20" },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
@@ -14,7 +22,13 @@
     "test:e2e": "node --test test/integration/*.test.mjs",
     "verify": "npm run build && npm test"
   },
-  "keywords": ["a2a", "mcp", "model-context-protocol", "agent", "bridge"],
+  "keywords": [
+    "a2a",
+    "mcp",
+    "model-context-protocol",
+    "agent",
+    "bridge"
+  ],
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^22.10.0",

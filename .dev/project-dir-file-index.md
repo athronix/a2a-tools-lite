@@ -1,7 +1,7 @@
 # 目录与文件索引（v1.0.0）
 
 ```
-a2a-mcp-bridge/
+a2a-tools-lite/
 ├── src/
 │   ├── index.ts                      # 入口：config → client → bridge → stdio 循环
 │   ├── domain/task.ts                # 任务状态机、等待态语义化、v1/v0.3 解析
